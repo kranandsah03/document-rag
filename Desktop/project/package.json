@@ -1,0 +1,30 @@
+{
+  "name": "document-intelligence-hub",
+  "version": "1.0.0",
+  "description": "Document Intelligence and Knowledge Search Hub - Full Stack MERN Application",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start-backend": "cd backend && npm start",
+    "start-frontend": "cd frontend && npm start",
+    "dev-backend": "cd backend && npm run dev",
+    "dev": "concurrently \"npm run dev-backend\" \"npm run start-frontend\"",
+    "build-frontend": "cd frontend && npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "your-repo-url-here"
+  },
+  "keywords": [
+    "mern",
+    "document",
+    "ai",
+    "search",
+    "knowledge"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.1"
+  }
+}

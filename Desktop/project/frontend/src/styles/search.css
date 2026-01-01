@@ -1,0 +1,232 @@
+/* ========================================
+   SEARCH PAGE STYLES
+   ======================================== */
+.search-card {
+  border: none;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  animation: scaleIn 0.4s ease-out;
+}
+
+.search-textarea {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 15px;
+  resize: vertical;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.search-textarea:focus {
+  outline: none;
+  border-color: #6c757d;
+  box-shadow: 0 0 0 3px rgba(108, 117, 125, 0.1);
+}
+
+.btn-search {
+  background-color: #6c757d;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-search:hover:not(:disabled) {
+  background-color: #495057;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(108, 117, 125, 0.3);
+}
+
+.btn-search:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Answer Card */
+.answer-card {
+  border: none;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.1);
+  animation: slideInUp 0.5s ease-out;
+  border-left: 4px solid #28a745;
+}
+
+.answer-card .card-header {
+  border-bottom: 1px solid #dee2e6;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  padding: 20px;
+}
+
+.answer-text {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #212529;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 0 0 10px 10px;
+}
+
+/* References Card */
+.references-card {
+  border: none;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  animation: slideInUp 0.6s ease-out;
+  overflow: hidden;
+}
+
+.references-card .card-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+  padding: 20px;
+}
+
+.reference-item {
+  border-bottom: 1px solid #dee2e6;
+}
+
+.reference-item:last-child {
+  border-bottom: none;
+}
+
+.reference-header {
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: #ffffff;
+}
+
+.reference-header:hover {
+  background-color: #f8f9fa;
+}
+
+.reference-header p {
+  margin-bottom: 6px;
+}
+
+.transition-icon {
+  transition: transform 0.3s ease;
+  color: #6c757d;
+  font-size: 0.8rem;
+}
+
+.transition-icon.expanded {
+  transform: rotate(180deg);
+}
+
+.reference-content {
+  padding: 0 20px 20px 20px;
+  background-color: #f8f9fa;
+  animation: slideInDown 0.3s ease-out;
+}
+
+.reference-excerpt {
+  margin-bottom: 15px;
+  padding: 15px;
+  background-color: #ffffff;
+  border-left: 3px solid #6c757d;
+  border-radius: 4px;
+}
+
+.reference-excerpt p {
+  margin-top: 10px;
+  color: #495057;
+  font-style: italic;
+}
+
+.reference-score {
+  padding: 10px 15px;
+  background-color: #ffffff;
+  border-radius: 4px;
+  border-left: 3px solid #17a2b8;
+}
+
+.reference-score p {
+  margin-top: 8px;
+  font-weight: 600;
+  color: #0c5460;
+}
+
+/* Tips Card */
+.tips-card {
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  animation: slideInRight 0.4s ease-out;
+}
+
+.tips-card h6 {
+  color: #495057;
+}
+
+.tips-card li {
+  color: #6c757d;
+  line-height: 1.6;
+}
+
+.tips-card hr {
+  border-color: #dee2e6;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .tips-card {
+    position: relative;
+    top: auto !important;
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .search-card {
+    border-radius: 10px;
+  }
+
+  .search-textarea {
+    font-size: 1rem;
+  }
+
+  .reference-header {
+    padding: 15px;
+  }
+
+  .reference-content {
+    padding: 0 15px 15px 15px;
+  }
+
+  .answer-text {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .search-card .card-body {
+    padding: 15px;
+  }
+
+  .reference-header p:first-child {
+    font-size: 0.9rem;
+  }
+
+  .reference-header p:last-child {
+    font-size: 0.85rem;
+  }
+
+  .btn-search {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Loading state */
+.search-card.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
